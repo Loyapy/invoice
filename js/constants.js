@@ -5,12 +5,12 @@
 
 const COMPANY = {
   name: "Loyapy Trading",
-  address: "Mirpur, Dhaka, Bangladesh",
-  mobile: "+8801515214156",
-  email: "info@loyapytrading.com",         // optional
-  website: "www.loyapytrading.com",        // optional
-  logoText: "LT",                          // fallback if no logo image
-  logoImage: "images/logo.png",            // path to logo (if exists)
+  address: "Tintola Mor, Bhawal College Road- Gazipur, Bangladesh",
+  mobile: "+8801963188339",
+  email: "info.loyapy@gmail.com",         // optional
+  website: "www.loyapy.com",        // optional
+  logoText: "LP",                          // fallback if no logo image
+  logoImage: "logo.png",            // path to logo (if exists)
   managingPartner: "Managing Partner",     // right signature label
   managingPartnerName: "Loyapy Trading",   // auto-filled signature name
 };
@@ -18,7 +18,7 @@ const COMPANY = {
 const INVOICE_DEFAULTS = {
   currency: "৳",           // BDT taka sign
   currencyCode: "BDT",
-  invoicePrefix: "LT-",
+  invoicePrefix: "LP-",
   defaultUnit: "Pcs",
   paymentTerms: "Due on receipt",
   notes: "Thank you for your business!", // footer note
